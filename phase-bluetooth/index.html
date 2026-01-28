@@ -1,0 +1,33 @@
+<<<<<<< HEAD
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Phase 1 Assignment – Bluetooth Transfer</title>
+</head>
+<body>
+
+  <h2>Bluetooth File Transfer</h2>
+
+  <p id="status">Status: ❌ Disconnected</p>
+
+  <button onclick="connectBluetooth()">Scan & Connect</button>
+  <button onclick="sendData()">Send Dummy File</button>
+
+  <!-- NEW: select .bin file -->
+  <input type="file" id="fileInput" accept=".bin" />
+  <button onclick="sendBinFile()">Send .bin File</button>
+
+  <h3>Sent File Preview</h3>
+  <pre id="filePreview" style="
+    background:#111;
+    color:#0f0;
+    padding:10px;
+    max-height:250px;
+    overflow:auto;
+    border-radius:6px;
+  "></pre>
+
+  <script src="script.js"></script>
+</body>
+</html>
